@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lange="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nginx Demo</title>
+  </head>
+  <body>
+    <h1>Nginx demo</h1>
+    <p>Request Count: <span id="count"> </span></p>
+    <p>Container Count: <span id="container"> </span></p>
+
+    <script>
+      const countEl = document.getElementById("count");
+      const containerEl = document.getElementById("container");
+
+      async function updateData() {
+        const resCOunt = await fetch("/api");
+        const count = await resCOunt.json();
+        countEl.textContent = count.count;
+
+        const resContainer = await fetch("/container");
+        const container = await resContainer.json();
+        containerEl.textContent = container.containers;
+      }
+
+      setInterval(updateData, 1000);
+    </script>
+  </body>
+</html>

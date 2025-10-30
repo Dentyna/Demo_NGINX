@@ -1,0 +1,27 @@
+2025/10/30 13:43:10 [emerg] 18628#17224: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:45:11 [emerg] 24324#7260: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:47:33 [emerg] 11488#20684: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:47:51 [notice] 3376#24756: signal process started
+2025/10/30 13:47:51 [error] 3376#24756: invalid PID number "" in "C:\nginx/logs/nginx.pid"
+2025/10/30 13:50:16 [emerg] 15932#7376: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:51:02 [emerg] 22928#20432: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:52:09 [emerg] 27524#27272: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:53:01 [emerg] 4184#14900: bind() to 0.0.0.0:80 failed (10013: An attempt was made to access a socket in a way forbidden by its access permissions)
+2025/10/30 13:56:15 [error] 27280#8488: *1 CreateFile() "C:\nginx/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost:8080", referrer: "http://localhost:8080/"
+2025/10/30 14:06:15 [notice] 27684#11584: signal process started
+2025/10/30 14:06:15 [error] 27684#11584: OpenEvent("Global\ngx_reload_16688") failed (5: Access is denied)
+2025/10/30 14:07:46 [notice] 23512#18980: signal process started
+2025/10/30 14:08:30 [notice] 27444#24752: signal process started
+2025/10/30 14:11:29 [notice] 11280#28452: signal process started
+2025/10/30 14:16:56 [notice] 13356#15844: signal process started
+2025/10/30 14:16:56 [error] 13356#15844: OpenEvent("Global\ngx_reload_26336") failed (5: Access is denied)
+2025/10/30 14:17:46 [notice] 16736#20216: signal process started
+2025/10/30 14:21:54 [notice] 28536#16036: signal process started
+2025/10/30 15:01:06 [emerg] 14616#23704: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:01:12 [emerg] 27100#13368: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:01:50 [emerg] 21412#21640: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:02:37 [emerg] 12380#15032: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:02:46 [emerg] 12684#22212: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:02:50 [emerg] 19960#4388: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:03:02 [emerg] 9004#3364: duplicate location "/" in C:\nginx/conf/nginx.conf:48
+2025/10/30 15:03:59 [notice] 15228#15876: signal process started
