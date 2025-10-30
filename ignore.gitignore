@@ -1,0 +1,12 @@
+# ignore nginx runtime artifacts and secrets
+logs/
+temp/
+*.pid
+*.sock
+*.log
+# local ssl keys (if any)
+*.key
+*.pem
+.env
+Thumbs.db
+desktop.ini
